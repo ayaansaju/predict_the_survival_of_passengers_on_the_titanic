@@ -8,7 +8,7 @@ import pandas as pd
 import pickle
 
 # Load the trained model
-with open('classification_model_20260305_210323.pkl', 'rb') as f:
+with open('classification_model_20260305_210703.pkl', 'rb') as f:
     saved_data = pickle.load(f)
     model = saved_data['model']
     scaler = saved_data['scaler']
